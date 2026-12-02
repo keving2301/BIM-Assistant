@@ -3,6 +3,9 @@
 export default {
   target: 'static',
 
+  // Fixed dev port for this project; the map of all local projects is in ~/Projects/PORTS.md
+  server: { port: 4200 },
+
   head: {
     titleTemplate: (title) => (title ? `${title} | BIM Virtual Assistant` : 'BIM Virtual Assistant'),
     htmlAttrs: { lang: 'en' },
